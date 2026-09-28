@@ -13,5 +13,3 @@ What would you like to see implemented? A clear and concise description of what 
 
 **Use Case**
 Describe a scenario where this feature could come handy.
-
-

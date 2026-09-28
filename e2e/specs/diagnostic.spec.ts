@@ -28,7 +28,7 @@ async function savePageSource(filename: string): Promise<string> {
     fs.mkdirSync(OUTPUT_DIR, {recursive: true});
   }
 
-  const platform = driver.isAndroid ? "Android" : driver.isIOS ? "iOS" : "unknown"; 
+  const platform = driver.isAndroid ? "Android" : driver.isIOS ? "iOS" : "unknown";
   const filePath = path.join(OUTPUT_DIR, `${filename}-${platform}.xml`);
   fs.writeFileSync(filePath, pageSource);
   console.log(`Saved: ${filePath}`);
